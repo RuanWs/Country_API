@@ -1,37 +1,29 @@
 # Country Lookup API
 
-A simple Spring Boot REST API created to practice consuming external APIs with Spring's `RestClient`.
+Small Spring Boot project to practice consuming an external REST API using `RestClient`.
 
 ## Technologies
 
-* Java 21+
+* Java
 * Spring Boot
 * Spring Web
 * RestClient
-* Java Records
 
-## Features
+## What it does
 
-* Search for a country by name
-* Consume country data from an external API
-* Return selected country information through a REST endpoint
-* Handle countries that are not found
+You can search for a country by name:
 
-## API Endpoint
-
-### Get country by name
-
-```http
+```text
 GET /country/{name}
 ```
 
 Example:
 
-```http
+```text
 GET /country/Brazil
 ```
 
-The application queries the external Countries API and returns information such as:
+The API gets the country information from `countries.dev` and returns:
 
 * Name
 * Capital
@@ -42,20 +34,18 @@ The application queries the external Countries API and returns information such 
 * Languages
 * Currencies
 
-## Architecture
+## Structure
 
 ```text
-Client
-  ↓
-CountryController
-  ↓
-CountryService
-  ↓
+Controller
+    ↓
+Service
+    ↓
 RestClient
-  ↓
-External Countries API
+    ↓
+External API
 ```
 
-## Purpose
+## Why I made it
 
-This project was built as a small practical exercise to learn how to consume external REST APIs using `RestClient` in Spring Boot.
+This was a small practice project to learn how to consume external APIs with Spring Boot and `RestClient`.
